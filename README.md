@@ -8,8 +8,6 @@ The **Marri Laxman Reddy Institute of Technology and Management (MLRITM), Hydera
 - **Mode:** Online
 - **Platform:** [GeeksforGeeks Contest](https://practice.geeksforgeeks.org/contest/ojas-the-coding-championship/)
 
-![OJAS 2026 Poster](./ojas_2026_poster.jpg)
-
 ## Problems & Solutions
 
 | # | Problem | Solution | Problem Statement |
